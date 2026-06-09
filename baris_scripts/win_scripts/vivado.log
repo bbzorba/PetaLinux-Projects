@@ -1,0 +1,162 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Jun  9 14:23:21 2026
+# Process ID         : 32200
+# Current directory  : D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts
+# Command line       : vivado.exe -mode batch -source D:\baris\personal\personal_projects\Z-PI\baris_scripts\win_scripts\flash_zpi.tcl -tclargs D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts/images/BOOT.BIN D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts/images/zynq_fsbl.elf -nojournal -nolog
+# Log file           : D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts/vivado.log
+# Journal file       : D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts\vivado.jou
+# Running On         : B1-JFM0RX3
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 155U
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 14
+# Host memory        : 16597 MB
+# Swap memory        : 13421 MB
+# Total Virtual      : 30019 MB
+# Available Virtual  : 7467 MB
+#-----------------------------------------------------------
+source {D:\baris\personal\personal_projects\Z-PI\baris_scripts\win_scripts\flash_zpi.tcl}
+# set bootbin [lindex $argv 0]
+# set fsbl    [lindex $argv 1]
+# if {$bootbin eq ""} {
+#     puts "ERROR: No BOOT.BIN path provided."
+#     exit 1
+# }
+# if {![file exists $bootbin]} {
+#     puts "ERROR: BOOT.BIN not found at: $bootbin"
+#     exit 1
+# }
+# if {$fsbl eq ""} {
+#     puts "ERROR: No zynq_fsbl.elf path provided."
+#     exit 1
+# }
+# if {![file exists $fsbl]} {
+#     puts "ERROR: zynq_fsbl.elf not found at: $fsbl"
+#     exit 1
+# }
+# puts "BOOT.BIN  : $bootbin"
+BOOT.BIN  : D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts/images/BOOT.BIN
+# puts "FSBL      : $fsbl"
+FSBL      : D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts/images/zynq_fsbl.elf
+# puts ""
+
+# puts "Opening Hardware Manager..."
+Opening Hardware Manager...
+# open_hw_manager
+open_hw_manager: Time (s): cpu = 00:00:07 ; elapsed = 00:00:12 . Memory (MB): peak = 559.953 ; gain = 224.285
+# connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2025.2
+  **** Build date : Oct 28 2025 at 10:03:13
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2025.2.0
+  ****** Build date   : Nov 14 2025-00:16:52
+    **** Build number : 2025.2.1763075812
+      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:11 . Memory (MB): peak = 564.957 ; gain = 5.004
+# open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/13620207920fe3
+open_hw_target: Time (s): cpu = 00:00:00 ; elapsed = 00:00:05 . Memory (MB): peak = 567.195 ; gain = 2.238
+# set device ""
+# foreach d [get_hw_devices] {
+#     if {[string match "*xc7z*" $d]} {
+#         set device $d
+#         break
+#     }
+# }
+# if {$device eq ""} {
+#     puts "ERROR: No xc7z device found in JTAG chain."
+#     puts "Available devices: [get_hw_devices]"
+#     puts "Check board is powered and in JTAG boot mode (SW1-1=ON, SW1-2=ON)."
+#     close_hw_manager
+#     exit 1
+# }
+# puts "Device    : $device"
+Device    : xc7z010_1
+# current_hw_device $device
+# refresh_hw_device $device
+INFO: [Labtools 27-1435] Device xc7z010 (JTAG device index = 1) is not programmed (DONE status = 0).
+# set flash_part ""
+# foreach candidate {
+#     w25q128fvsig-qspi-x4-single
+#     w25q128fvssig-qspi-x4-single
+#     w25q128jvsiq-qspi-x4-single
+#     w25q128jvssiq-qspi-x4-single
+#     s25fl128sxxxxxx0-qspi-x4-single
+#     mt25ql128-qspi-x4-single
+#     n25q128-3.3v-qspi-x4-single
+# } {
+#     set found [get_cfgmem_parts -quiet "*${candidate}*"]
+#     if {[llength $found] > 0} {
+#         set flash_part [lindex $found 0]
+#         break
+#     }
+# }
+# if {$flash_part eq ""} {
+#     puts "ERROR: No compatible qspi-x4-single flash part found in the Vivado cfgmem database."
+#     puts ""
+#     puts "Available qspi-x4-single parts on this Vivado install:"
+#     foreach p [get_cfgmem_parts -quiet "*qspi-x4-single*"] { puts "  $p" }
+#     close_hw_manager
+#     exit 1
+# }
+# puts "Flash part: $flash_part"
+Flash part: mt25ql128-qspi-x4-single
+# set cfgmem [create_hw_cfgmem -hw_device $device $flash_part]
+# set_property PROGRAM.BLANK_CHECK         0 $cfgmem
+# set_property PROGRAM.ERASE               1 $cfgmem
+# set_property PROGRAM.CFG_PROGRAM         1 $cfgmem
+# set_property PROGRAM.VERIFY              1 $cfgmem
+# set_property PROGRAM.CHECKSUM            0 $cfgmem
+# set_property PROGRAM.ADDRESS_RANGE       {use_file} $cfgmem
+# set_property PROGRAM.FILES               [list $bootbin] $cfgmem
+# set_property PROGRAM.PRM_FILE            {} $cfgmem
+# set_property PROGRAM.ZYNQ_FSBL                $fsbl    $cfgmem
+# refresh_hw_device $device
+INFO: [Labtools 27-1435] Device xc7z010 (JTAG device index = 1) is not programmed (DONE status = 0).
+# puts ""
+
+# puts "Erasing and programming QSPI flash — please wait (2-3 minutes)..."
+Erasing and programming QSPI flash — please wait (2-3 minutes)...
+# program_hw_cfgmem -hw_cfgmem $cfgmem
+WARNING: [Xicom 50-353] WARNING: Flash Mismatched. If flash programming fails, select the correct Flash and try again.
+Selected Flash: mt25ql128-qspi-x4-single
+Detected Flash: w25q32
+f probe 0 0 0
+Performing Erase Operation...
+Erase Operation successful.
+INFO: [Xicom 50-44] Elapsed time = 7 sec.
+Performing Program Operation...
+Program Operation successful.
+INFO: [Xicom 50-44] Elapsed time = 36 sec.
+Performing Verify Operation...
+INFO: [Xicom 50-44] Elapsed time = 46 sec.
+Verify Operation successful.
+INFO: [Labtoolstcl 44-377] Flash programming completed successfully
+program_hw_cfgmem: Time (s): cpu = 00:00:49 ; elapsed = 00:01:35 . Memory (MB): peak = 649.809 ; gain = 26.605
+# puts ""
+
+# puts "FLASH DONE"
+FLASH DONE
+# close_hw_manager
+INFO: [Common 17-206] Exiting Vivado at Tue Jun  9 14:25:35 2026...

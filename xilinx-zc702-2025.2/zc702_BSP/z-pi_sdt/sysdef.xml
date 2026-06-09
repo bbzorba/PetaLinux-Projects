@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<Project Version="1" Minor="7" DIGEST="">
+	<TOOL_VERSION Version="2025.2"/>
+	<MODE Name="Post-Synthesis"/>
+	<SYSTEMINFO BOARD="" PART="xc7z020clg400-1" ARCH="zynq" PACKAGE="clg400" DEVICE="7z020" SPEED="-1"/>
+	<PART Name="xc7z020clg400-1">
+		<SSIT IS_SSIT="0"/>
+		<NUM_OF_SLRS Value="1"/>
+	</PART>
+	<HIERARCHY Name="system_wrapper"/>
+	<File Type="HW_HANDOFF" Name="system.hwh" src_db="system.hwdef" DESIGN_HIERARCHY="system_i" BD_TYPE="DEFAULT_BD">
+	</File>
+	<File Type="BDA" Name="system.bda" src_db="system.hwdef">
+	</File>
+	<File Type="PS_FSBL_INIT" Name="ps7_init.c" src_db="system_processing_system7_0_0.hwdef">
+	</File>
+	<File Type="PS_FSBL_INIT" Name="ps7_init.h" src_db="system_processing_system7_0_0.hwdef">
+	</File>
+	<File Type="PS_FSBL_INIT_GPL" Name="ps7_init_gpl.c" src_db="system_processing_system7_0_0.hwdef">
+	</File>
+	<File Type="PS_FSBL_INIT_GPL" Name="ps7_init_gpl.h" src_db="system_processing_system7_0_0.hwdef">
+	</File>
+	<File Type="PS_INIT_HELP" Name="ps7_init.html" src_db="system_processing_system7_0_0.hwdef">
+	</File>
+	<File Type="PS_XMD_INIT" Name="ps7_init.tcl" src_db="system_processing_system7_0_0.hwdef">
+	</File>
+	<File Type="HW_HANDOFF" Name="system_axi_smc_hp0_0.hwh" src_db="system_axi_smc_hp0_0.hwdef" DESIGN_HIERARCHY="system_axi_smc_hp0_0" BD_TYPE="SCOPED_BD">
+	</File>
+	<File Type="BIT" Name="z-pi_sdt.bit" src_db="temp.hdf">
+	</File>
+	<DRIVERS>
+		<DRIVER IP_VLNV="digilentinc.com:ip:axi_dynclk:1.2">
+			<File PATH="drivers/dynclk/data/dynclk.mdd"/>
+			<File PATH="drivers/dynclk/data/dynclk.tcl"/>
+			<File PATH="drivers/dynclk/src/Makefile"/>
+			<File PATH="drivers/dynclk/src/ddynclk.h"/>
+			<File PATH="drivers/dynclk/src/ddynclk.c"/>
+			<File PATH="drivers/dynclk/src/ddynclk_selftest.c"/>
+			<File PATH="drivers/dynclk/src/ddynclk_g.c"/>
+			<File PATH="drivers/dynclk/src/ddynclk_sinit.c"/>
+		</DRIVER>
+	</DRIVERS>
+	<USEDRESOURCES/>
+	<DESIGN_DATA Type="rm">
+		<DESIGN_IDS DESIGN_ID="0" PARENT_ID="0" NODE_ID="0"/>
+	</DESIGN_DATA>
+</Project>
+

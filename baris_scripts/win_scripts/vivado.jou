@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Jun  9 14:23:21 2026
+# Process ID         : 32200
+# Current directory  : D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts
+# Command line       : vivado.exe -mode batch -source D:\baris\personal\personal_projects\Z-PI\baris_scripts\win_scripts\flash_zpi.tcl -tclargs D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts/images/BOOT.BIN D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts/images/zynq_fsbl.elf -nojournal -nolog
+# Log file           : D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts/vivado.log
+# Journal file       : D:/baris/personal/personal_projects/Z-PI/baris_scripts/win_scripts\vivado.jou
+# Running On         : B1-JFM0RX3
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 155U
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 14
+# Host memory        : 16597 MB
+# Swap memory        : 13421 MB
+# Total Virtual      : 30019 MB
+# Available Virtual  : 7467 MB
+#-----------------------------------------------------------
+source {D:\baris\personal\personal_projects\Z-PI\baris_scripts\win_scripts\flash_zpi.tcl}
