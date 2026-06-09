@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Jun  7 17:48:24 2026
+# Process ID         : 67146
+# Current directory  : /home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/system_axi_smc_hp0_0_synth_1
+# Command line       : vivado -log system_axi_smc_hp0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source system_axi_smc_hp0_0.tcl
+# Log file           : /home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/system_axi_smc_hp0_0_synth_1/system_axi_smc_hp0_0.vds
+# Journal file       : /home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/system_axi_smc_hp0_0_synth_1/vivado.jou
+# Running On         : bbzorba
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
+# CPU Frequency      : 4599.948 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 8
+# Host memory        : 33592 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 37887 MB
+# Available Virtual  : 18694 MB
+#-----------------------------------------------------------
+source system_axi_smc_hp0_0.tcl -notrace

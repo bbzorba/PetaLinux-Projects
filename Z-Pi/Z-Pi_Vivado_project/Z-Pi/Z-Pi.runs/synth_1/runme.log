@@ -1,0 +1,329 @@
+
+*** Running vivado
+    with args -log system_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source system_wrapper.tcl
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Jun  7 17:49:53 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source system_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/src/vivado-library-master'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/bbzorba/Desktop/Embedded_Systems/Vivado/2025.2/data/ip'.
+Command: synth_design -top system_wrapper -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 68760
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2296.309 ; gain = 481.188 ; free physical = 7881 ; free virtual = 21096
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'system_wrapper' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/hdl/system_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'system' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:610]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_dynclk_0_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_dynclk_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_dynclk_0_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_dynclk_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'PXL_CLK_5X_O' of module 'system_axi_dynclk_0_0' is unconnected for instance 'axi_dynclk_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:834]
+WARNING: [Synth 8-7071] port 'LOCKED_O' of module 'system_axi_dynclk_0_0' is unconnected for instance 'axi_dynclk_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:834]
+WARNING: [Synth 8-7023] instance 'axi_dynclk_0' of module 'system_axi_dynclk_0_0' has 25 connections declared, but only 23 given [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:834]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_interconnect_0_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1233]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_LCIC31' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_LCIC31' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:13]
+INFO: [Synth 8-6157] synthesizing module 'm01_couplers_imp_1QVELOC' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:140]
+INFO: [Synth 8-6155] done synthesizing module 'm01_couplers_imp_1QVELOC' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:140]
+INFO: [Synth 8-6157] synthesizing module 'm02_couplers_imp_1KEU66M' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:249]
+INFO: [Synth 8-6155] done synthesizing module 'm02_couplers_imp_1KEU66M' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:249]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_Y9JEWS' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:364]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_interconnect_0_imp_auto_pc_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_interconnect_0_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_interconnect_0_imp_auto_pc_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_interconnect_0_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_Y9JEWS' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:364]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_interconnect_0_imp_xbar_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_interconnect_0_imp_xbar_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_interconnect_0_imp_xbar_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_interconnect_0_imp_xbar_0_stub.v:6]
+WARNING: [Synth 8-689] width (3) of port connection 'm_axi_arprot' does not match port width (9) of module 'system_axi_interconnect_0_imp_xbar_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1785]
+WARNING: [Synth 8-689] width (3) of port connection 'm_axi_awprot' does not match port width (9) of module 'system_axi_interconnect_0_imp_xbar_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1789]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_interconnect_0_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1233]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_smc_hp0_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_smc_hp0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_smc_hp0_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_smc_hp0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_vdma_0_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_vdma_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_vdma_0_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_axi_vdma_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mm2s_frame_ptr_out' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 's2mm_frame_ptr_out' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tdata' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tkeep' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tuser' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tvalid' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tlast' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 's_axis_s2mm_tready' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7071] port 's2mm_introut' of module 'system_axi_vdma_0_0' is unconnected for instance 'axi_vdma_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+WARNING: [Synth 8-7023] instance 'axi_vdma_0' of module 'system_axi_vdma_0_0' has 67 connections declared, but only 57 given [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1028]
+INFO: [Synth 8-6157] synthesizing module 'system_processing_system7_0_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_processing_system7_0_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_processing_system7_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BID' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RID' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'system_processing_system7_0_0' has 111 connections declared, but only 103 given [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1086]
+INFO: [Synth 8-6157] synthesizing module 'system_rst_ps7_0_100M_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_rst_ps7_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_rst_ps7_0_100M_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_rst_ps7_0_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'system_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1190]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'system_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1190]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'system_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1190]
+WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'system_rst_ps7_0_100M_0' has 10 connections declared, but only 7 given [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1190]
+INFO: [Synth 8-6157] synthesizing module 'system_v_tc_0_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_v_tc_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_v_tc_0_0' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/.Xil/Vivado-68660-bbzorba/realtime/system_v_tc_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'hsync_out' of module 'system_v_tc_0_0' is unconnected for instance 'v_tc_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1198]
+WARNING: [Synth 8-7071] port 'hblank_out' of module 'system_v_tc_0_0' is unconnected for instance 'v_tc_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1198]
+WARNING: [Synth 8-7071] port 'vsync_out' of module 'system_v_tc_0_0' is unconnected for instance 'v_tc_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1198]
+WARNING: [Synth 8-7071] port 'vblank_out' of module 'system_v_tc_0_0' is unconnected for instance 'v_tc_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1198]
+WARNING: [Synth 8-7071] port 'active_video_out' of module 'system_v_tc_0_0' is unconnected for instance 'v_tc_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1198]
+WARNING: [Synth 8-7071] port 'irq' of module 'system_v_tc_0_0' is unconnected for instance 'v_tc_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1198]
+WARNING: [Synth 8-7071] port 'fsync_out' of module 'system_v_tc_0_0' is unconnected for instance 'v_tc_0' [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1198]
+WARNING: [Synth 8-7023] instance 'v_tc_0' of module 'system_v_tc_0_0' has 39 connections declared, but only 32 given [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:1198]
+INFO: [Synth 8-6155] done synthesizing module 'system' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/synth/system.v:610]
+INFO: [Synth 8-6155] done synthesizing module 'system_wrapper' (0#1) [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/hdl/system_wrapper.v:13]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_Y9JEWS is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_Y9JEWS is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m02_couplers_imp_1KEU66M is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m02_couplers_imp_1KEU66M is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m02_couplers_imp_1KEU66M is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m02_couplers_imp_1KEU66M is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_1QVELOC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_1QVELOC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m01_couplers_imp_1QVELOC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m01_couplers_imp_1QVELOC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_LCIC31 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_LCIC31 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_LCIC31 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_LCIC31 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module system_axi_interconnect_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2391.246 ; gain = 576.125 ; free physical = 7787 ; free virtual = 21002
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2394.215 ; gain = 579.094 ; free physical = 7787 ; free virtual = 21005
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2394.215 ; gain = 579.094 ; free physical = 7787 ; free virtual = 21005
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2398.215 ; gain = 0.000 ; free physical = 7785 ; free virtual = 21000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0/system_processing_system7_0_0_in_context.xdc] for cell 'system_i/processing_system7_0'
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0/system_processing_system7_0_0_in_context.xdc] for cell 'system_i/processing_system7_0'
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_vdma_0_0/system_axi_vdma_0_0/system_axi_vdma_0_0_in_context.xdc] for cell 'system_i/axi_vdma_0'
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_vdma_0_0/system_axi_vdma_0_0/system_axi_vdma_0_0_in_context.xdc] for cell 'system_i/axi_vdma_0'
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_v_tc_0_0/system_v_tc_0_0/system_v_tc_0_0_in_context.xdc] for cell 'system_i/v_tc_0'
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_v_tc_0_0/system_v_tc_0_0/system_v_tc_0_0_in_context.xdc] for cell 'system_i/v_tc_0'
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_interconnect_0_imp_xbar_0/system_axi_interconnect_0_imp_xbar_0/system_axi_interconnect_0_imp_xbar_0_in_context.xdc] for cell 'system_i/axi_interconnect_0/xbar'
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_interconnect_0_imp_xbar_0/system_axi_interconnect_0_imp_xbar_0/system_axi_interconnect_0_imp_xbar_0_in_context.xdc] for cell 'system_i/axi_interconnect_0/xbar'
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_interconnect_0_imp_auto_pc_0/system_axi_interconnect_0_imp_auto_pc_0/system_axi_interconnect_0_imp_auto_pc_0_in_context.xdc] for cell 'system_i/axi_interconnect_0/s00_couplers/auto_pc'
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_interconnect_0_imp_auto_pc_0/system_axi_interconnect_0_imp_auto_pc_0/system_axi_interconnect_0_imp_auto_pc_0_in_context.xdc] for cell 'system_i/axi_interconnect_0/s00_couplers/auto_pc'
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_dynclk_0_0/system_axi_dynclk_0_0/system_axi_dynclk_0_0_in_context.xdc] for cell 'system_i/axi_dynclk_0'
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_dynclk_0_0/system_axi_dynclk_0_0/system_axi_dynclk_0_0_in_context.xdc] for cell 'system_i/axi_dynclk_0'
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_rst_ps7_0_100M_0/system_rst_ps7_0_100M_0/system_rst_ps7_0_100M_0_in_context.xdc] for cell 'system_i/rst_ps7_0_100M'
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_rst_ps7_0_100M_0/system_rst_ps7_0_100M_0/system_rst_ps7_0_100M_0_in_context.xdc] for cell 'system_i/rst_ps7_0_100M'
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_smc_hp0_0/system_axi_smc_hp0_0/system_axi_smc_hp0_0_in_context.xdc] for cell 'system_i/axi_smc_hp0'
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.gen/sources_1/bd/system/ip/system_axi_smc_hp0_0/system_axi_smc_hp0_0/system_axi_smc_hp0_0_in_context.xdc] for cell 'system_i/axi_smc_hp0'
+Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2445.867 ; gain = 0.000 ; free physical = 7817 ; free virtual = 21033
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2445.902 ; gain = 0.000 ; free physical = 7817 ; free virtual = 21033
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2445.902 ; gain = 630.781 ; free physical = 7891 ; free virtual = 21108
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2453.871 ; gain = 638.750 ; free physical = 7891 ; free virtual = 21109
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2453.871 ; gain = 638.750 ; free physical = 7905 ; free virtual = 21124
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2453.871 ; gain = 638.750 ; free physical = 7900 ; free virtual = 21119
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port M00_ACLK in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module system_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module system_axi_interconnect_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2453.871 ; gain = 638.750 ; free physical = 7962 ; free virtual = 21184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2554.871 ; gain = 739.750 ; free physical = 7831 ; free virtual = 21054
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2555.871 ; gain = 740.750 ; free physical = 7824 ; free virtual = 21047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2565.887 ; gain = 750.766 ; free physical = 7816 ; free virtual = 21033
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2752.699 ; gain = 937.578 ; free physical = 7669 ; free virtual = 20887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2752.699 ; gain = 937.578 ; free physical = 7669 ; free virtual = 20887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2752.699 ; gain = 937.578 ; free physical = 7669 ; free virtual = 20887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2752.699 ; gain = 937.578 ; free physical = 7669 ; free virtual = 20887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2752.699 ; gain = 937.578 ; free physical = 7669 ; free virtual = 20887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2752.699 ; gain = 937.578 ; free physical = 7669 ; free virtual = 20888
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------------------------------+----------+
+|      |BlackBox name                           |Instances |
++------+----------------------------------------+----------+
+|1     |system_axi_dynclk_0_0                   |         1|
+|2     |system_axi_interconnect_0_imp_xbar_0    |         1|
+|3     |system_axi_interconnect_0_imp_auto_pc_0 |         1|
+|4     |system_axi_smc_hp0_0                    |         1|
+|5     |system_axi_vdma_0_0                     |         1|
+|6     |system_processing_system7_0_0           |         1|
+|7     |system_rst_ps7_0_100M_0                 |         1|
+|8     |system_v_tc_0_0                         |         1|
++------+----------------------------------------+----------+
+
+Report Cell Usage: 
++------+--------------------------------------+------+
+|      |Cell                                  |Count |
++------+--------------------------------------+------+
+|1     |system_axi_dynclk_0                   |     1|
+|2     |system_axi_interconnect_0_imp_auto_pc |     1|
+|3     |system_axi_interconnect_0_imp_xbar    |     1|
+|4     |system_axi_smc_hp0                    |     1|
+|5     |system_axi_vdma_0                     |     1|
+|6     |system_processing_system7_0           |     1|
+|7     |system_rst_ps7_0_100M                 |     1|
+|8     |system_v_tc_0                         |     1|
++------+--------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2752.699 ; gain = 937.578 ; free physical = 7669 ; free virtual = 20888
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 8 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2752.699 ; gain = 885.891 ; free physical = 7669 ; free virtual = 20894
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2752.707 ; gain = 937.578 ; free physical = 7669 ; free virtual = 20894
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2752.707 ; gain = 0.000 ; free physical = 7669 ; free virtual = 20891
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2752.707 ; gain = 0.000 ; free physical = 7839 ; free virtual = 21056
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 38b02800
+INFO: [Common 17-83] Releasing license: Synthesis
+45 Infos, 67 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:27 ; elapsed = 00:00:25 . Memory (MB): peak = 2752.734 ; gain = 1130.254 ; free physical = 7837 ; free virtual = 21054
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1882.866; main = 1882.866; forked = 280.092
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3440.086; main = 2752.703; forked = 994.215
+INFO: [Common 17-1381] The checkpoint '/home/bbzorba/Desktop/Embedded_Systems/Z-Pi/Z-Pi_Vivado_project/Z-Pi/Z-Pi.runs/synth_1/system_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file system_wrapper_utilization_synth.rpt -pb system_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Jun  7 17:50:23 2026...

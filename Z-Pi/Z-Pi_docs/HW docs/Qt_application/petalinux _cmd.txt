@@ -1,0 +1,101 @@
+﻿1.petalinux-create --type project --template zynq --name ax_peta
+
+
+
+ sudo apt-get install tofrodos gawk xvfb git libncurses5-dev tftpd zlib1g-dev zlib1g-dev:i386 \ libssl-dev flex bison chrpath socat autoconf libtool texinfo gcc-multilib \ libsdl1.2-dev libglib2.0-dev screen pax
+
+
+2.petalinux-config --get-hw-description ../linux_base.sdk  
+/home/alinx/linux-xlnx-xilinx-v2017.4
+/home/subomb/linux-xlnx-xilinx-v2017.4
+3.source /opt/Xilinx/Vivado/2017.4/settings64.sh  
+  source /opt/pkg/petalinux/settings.sh
+
+
+  
+
+4.petalinux-config 
+
+5. petalinux-config -c kernel  
+
+
+startup
+
+6. petalinux-config -c rootfs  
+
+7.petalinux-build   	
+
+8. petalinux-package --boot --fsbl ./images/linux/zynq_fsbl.elf --fpga --u-boot --force  
+
+9.sudo tar zxvpf debian_rootfs.tar.gz 
+  
+10.sudo su     
+
+11.sudo -s 
+
+12 cp 源目录   目的目录
+13  source /opt/pkg/petalinux/settings.sh  
+14  /home/jerry/Desktop/Kernel/linux-xlnx-xilinx-v2017.40  //内核源码路径
+
+15  sudo tar zxvpf debian_rootfs.tar.gz  //解压根文件系统
+16 sudo rsync -av ./ /media/jerry/EXT    //同步根文件系统
+
+17 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
+
+18 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- xilinx_zynq_defconfig
+
+19 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
+
+20 petalinux-create -t modules --name alinxdriver --enable  //新建一个moudle 编译驱动成.ko文件。只需要修改.c文件，无需修改makefile
+
+21 source /opt/Xilinx/SDK/2017.4/settings64.sh 
+
+22cd /media/jerry/EXT
+
+23 cd /home/jerry/Desktop
+
+
+
+//得到的编译后的驱动位置,黑金提供的是：
+/home/jerry/Desktop/peta_prj/ax_peta/build/tmp/sysroots-components/plnx_zynqmp/alinxdriver/lib/modules/4.14.0/extra/alinxdriver.ko
+
+实际找到的编译后的文件位置：
+/home/jerry/Desktop/peta_prj/ax_peta/build/tmp/sysroots/plnx_arm/lib/modules/4.9.0-xilinx/extra           
+
+
+
+
+
+24 https://www.cnblogs.com/yinheyi/p/6266748.html   //debian系统下的ssh服务器的安装
+板子联网的情况下：
+apt-get install openssh-client
+apt-get install openssh-server
+
+安装完成后查看它们运行的进程：
+ps -e |grep ssh
+
+#输出:
+1943    ?      00:00:00   ssh-agent        #表示客户端已运行；
+16322  ?      00:00:00   sshd              #表示服务端已运行；
+
+重启服务器
+方法一：
+ /etc/init.d/ssh restart
+
+# 方法二：
+service ssh restart
+
+安装ftp服务器 https://blog.csdn.net/jizhunboss/article/details/52315054
+apt-get install vsftpd   #根据提示，输入y安装完成
+三、配置Vsftpd服务器
+
+cp /etc/vsftpd.conf  /etc/vsftpd.confbak  #备份原有配置文件
+
+vi /etc/vsftpd.conf  #编辑
+
+
+
+基于内核驱动编译不过 对内核这样操作，虽然可以编译驱动，但是不能petalinux编译内核  
+1.make oldconfig  2. make prepare 3. make scripts
+还原内核 make mrproper
+

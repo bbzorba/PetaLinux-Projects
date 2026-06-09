@@ -1,0 +1,1 @@
+cmd_/home/geyuxi/Desktop/make/goodix_gt9xx.ko := arm-linux-gnueabihf-ld -EL -r  -T /home/geyuxi/Desktop/kernel-zdyz/scripts/module-common.lds --build-id  -o /home/geyuxi/Desktop/make/goodix_gt9xx.ko /home/geyuxi/Desktop/make/goodix_gt9xx.o /home/geyuxi/Desktop/make/goodix_gt9xx.mod.o ;  true
