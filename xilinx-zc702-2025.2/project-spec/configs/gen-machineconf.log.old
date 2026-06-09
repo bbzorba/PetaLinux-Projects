@@ -1,14 +1,14 @@
-2026-06-09 22:04:15,055 - [DEBUG] Using xsct from : /home/bbzorba/Desktop/Embedded_Systems/PetaLinux/components/xsct/bin/xsct
-2026-06-09 22:04:15,055 - [INFO] Getting Platform info from HW file
-2026-06-09 22:04:15,055 - [DEBUG] Using the soc_family specified by user:zynq
-2026-06-09 22:04:15,068 - [DEBUG] Hardware Configuration:
-2026-06-09 22:04:15,068 - [DEBUG] MACHINE     = "None"
-2026-06-09 22:04:15,068 - [DEBUG] DEVICE_ID   = "7z020"
-2026-06-09 22:04:15,068 - [DEBUG] SOC_FAMILY  = "zynq"
-2026-06-09 22:04:15,068 - [DEBUG] SOC_VARIANT = ""
-2026-06-09 22:04:15,068 - [INFO] Silentconfig project
-2026-06-09 22:04:15,068 - [DEBUG] Running CMD: yes "" | env KCONFIG_CONFIG=/home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/config conf /home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/configs/Kconfig
-2026-06-09 22:04:15,072 - [DEBUG] *
+2026-06-09 22:17:04,601 - [DEBUG] Using xsct from : /home/bbzorba/Desktop/Embedded_Systems/PetaLinux/components/xsct/bin/xsct
+2026-06-09 22:17:04,601 - [INFO] Getting Platform info from HW file
+2026-06-09 22:17:04,601 - [DEBUG] Using the soc_family specified by user:zynq
+2026-06-09 22:17:04,616 - [DEBUG] Hardware Configuration:
+2026-06-09 22:17:04,616 - [DEBUG] MACHINE     = "None"
+2026-06-09 22:17:04,616 - [DEBUG] DEVICE_ID   = "7z020"
+2026-06-09 22:17:04,617 - [DEBUG] SOC_FAMILY  = "zynq"
+2026-06-09 22:17:04,617 - [DEBUG] SOC_VARIANT = ""
+2026-06-09 22:17:04,617 - [INFO] Silentconfig project
+2026-06-09 22:17:04,617 - [DEBUG] Running CMD: yes "" | env KCONFIG_CONFIG=/home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/config conf /home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/configs/Kconfig
+2026-06-09 22:17:04,620 - [DEBUG] *
 * PetaLinux System Configuration
 *
 ZYNQ Configuration (SYSTEM_ZYNQ) [Y/?] y
@@ -226,9 +226,9 @@ user layer 0 (USER_LAYER_0) []
 #
 # configuration written to /home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/config
 #
-2026-06-09 22:04:15,112 - [INFO] Silentconfig rootfs
-2026-06-09 22:04:15,112 - [DEBUG] Running CMD: yes "" | env KCONFIG_CONFIG=/home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/rootfs_config conf /home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/rootfsconfigs/Kconfig
-2026-06-09 22:04:15,120 - [DEBUG] *
+2026-06-09 22:17:04,659 - [INFO] Silentconfig rootfs
+2026-06-09 22:17:04,660 - [DEBUG] Running CMD: yes "" | env KCONFIG_CONFIG=/home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/rootfs_config conf /home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/rootfsconfigs/Kconfig
+2026-06-09 22:17:04,668 - [DEBUG] *
 * Configuration
 *
 *
@@ -3511,7 +3511,7 @@ Add Users to Sudo users (ADD_USERS_TO_SUDOERS) [petalinux]
 #
 # configuration written to /home/bbzorba/Desktop/Embedded_Systems/PetaLinux/xilinx-zc702-2025.2/project-spec/configs/rootfs_config
 #
-2026-06-09 22:04:15,126 - [INFO] Generating configuration files
-2026-06-09 22:04:15,127 - [DEBUG] No multilibs enabled.
-2026-06-09 22:04:15,127 - [DEBUG] No multilibs enabled.
-2026-06-09 22:04:15,140 - [DEBUG] Shutting down bitbake
+2026-06-09 22:17:04,674 - [INFO] Generating configuration files
+2026-06-09 22:17:04,675 - [DEBUG] No multilibs enabled.
+2026-06-09 22:17:04,675 - [DEBUG] No multilibs enabled.
+2026-06-09 22:17:04,687 - [DEBUG] Shutting down bitbake
