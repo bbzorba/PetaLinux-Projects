@@ -3752,6 +3752,7 @@ CONFIG_Init-manager-sysvinit=y
 # CONFIG_debug-tweaks is not set
 # CONFIG_gpio-demo is not set
 CONFIG_mydriver=y
+CONFIG_xilinxvdmafb=y
 # CONFIG_peekpoke is not set
 
 #

@@ -10,6 +10,11 @@ IMAGE_INSTALL:append = " \
     python3 \
     i2c-tools \
     dropbear \
+    xilinxvdmafb \
+    qtbase \
+    qtbase-fonts \
+    qtbase-plugins \
+    myqtapp \
 "
 
 # -------------------------------------------------

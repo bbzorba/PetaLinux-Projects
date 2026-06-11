@@ -77,22 +77,38 @@
 	};
 };
 
-&amba_pl {
-	ax_encoder_0: ax_encoder {
-		compatible = "ax_lcd,drm-encoder";
-	};
-
-	xilinx_drm {
-		compatible = "xlnx,drm";
-		xlnx,vtc = <&v_tc_0>;
-		xlnx,connector-type = "HDMIA";
-		xlnx,encoder-slave = <&ax_encoder_0>;
+/* HDMI framebuffer node – uses Xilinx VDMA + VTC + Digilent AXI DynClk.
+ * compatible = "xilinx,vdmafb" is handled by the xilinxvdmafb.ko module.
+ * Display timings index 0 is used for HDMI mode (the "hdmi" property
+ * causes the driver to skip LCD-ID GPIO / backlight code).
+ * 720p60 is chosen for broad HDMI monitor compatibility; change to
+ * 1080p60 (clock-frequency = <148500000>, hactive = <1920>,
+ * vactive = <1080>) if your monitor requires it.
+ */
+/ {
+	xilinx_vdmafb: xilinx_vdmafb {
+		compatible = "xilinx,vdmafb";
+		status = "okay";
+		hdmi;
+		dmas = <&axi_vdma_0 0>;
+		dma-names = "lcd_vdma";
 		clocks = <&axi_dynclk_0>;
-		planes {
-			xlnx,pixel-format = "argb8888";
-			plane0 {
-				dmas = <&axi_vdma_0 0>;
-				dma-names = "dma";
+		clock-names = "lcd_pclk";
+		vtc = <&v_tc_0>;
+		display-timings {
+			native-mode = <&timing_720p>;
+			timing_720p: 720p60 {
+				clock-frequency = <74250000>;
+				hactive = <1280>;
+				vactive = <720>;
+				hfront-porch = <110>;
+				hback-porch = <220>;
+				hsync-len = <40>;
+				vfront-porch = <5>;
+				vback-porch = <20>;
+				vsync-len = <5>;
+				hsync-active = <0>;
+				vsync-active = <0>;
 			};
 		};
 	};

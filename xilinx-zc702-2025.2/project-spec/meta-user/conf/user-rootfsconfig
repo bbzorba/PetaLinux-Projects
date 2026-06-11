@@ -4,5 +4,7 @@
 CONFIG_gpio-demo
 CONFIG_peekpoke
 CONFIG_mydriver
+CONFIG_xilinxvdmafb
+CONFIG_myqtapp
 CONFIG_debug-tweaks
 CONFIG_add_extra_users
